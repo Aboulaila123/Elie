@@ -1,0 +1,6 @@
+{
+  "name": "ELIE W",
+  "description": "ELIE W Messenger - Global Messaging and Calling. Connect Everyone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
