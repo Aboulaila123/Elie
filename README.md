@@ -1,21 +1,81 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Elie - Messaging Application
 
-# Run and deploy your AI Studio app
+تطبيق رسائل فورية متكامل مشابه للواتس آب بميزات متقدمة.
 
-This contains everything you need to run your app locally.
+## ✨ الميزات
 
-View your app in AI Studio: https://ai.studio/apps/04dcb220-345a-43bd-bc1a-400879861e01
+### المصادقة (Authentication)
+- ✅ تسجيل عبر رقم الهاتف مع دعم جميع أكواد الدول
+- ✅ تسجيل عبر البريد الإلكتروني
+- ✅ التحقق بواسطة OTP
+- ✅ تسجيل الدخول آمن
 
-## Run Locally
+### الرسائل (Messaging)
+- ✅ رسائل نصية فورية
+- ✅ إرسال الصور والملفات
+- ✅ إرسال الرسائل الصوتية
+- ✅ دعم الرسائل المجموعة
+- ✅ تأكيد الاستقبال والقراءة
+- ✅ الرد على الرسائل (Reply)
+- ✅ تعديل الرسائل
+- ✅ حذف الرسائل
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+### المكالمات (Calls)
+- ✅ مكالمات صوتية
+- ✅ مكالمات فيديو
+- ✅ تقارير المكالمات
 
+### ميزات إضافية
+- ✅ آخر ظهور (Last Seen)
+- ✅ حالة "يكتب الآن" (Typing Status)
+- ✅ كتم الإشعارات
+- ✅ تثبيت المحادثات
+- ✅ البحث عن المستخدمين
+- ✅ ملف شخصي قابل للتخصيص
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 🛠️ التكنولوجيا
+
+- **Language**: Kotlin
+- **Architecture**: MVVM + Clean Architecture
+- **Database**: Room Database
+- **Backend**: Firebase
+- **Networking**: Retrofit + OkHttp
+- **UI**: Material Design 3
+- **Calling**: Agora SDK
+- **Dependency Injection**: Hilt
+- **Async**: Coroutines & Flow
+
+## 📁 هيكل المشروع
+
+```
+app/src/main/
+├── java/com/elie/messaging/
+│   ├── presentation/      # UI Layers (Activities, Fragments)
+│   ├── domain/           # Business Logic & Repositories
+│   ├── data/             # Data Layer (Database, API)
+│   └── service/          # Background Services
+├── res/                  # Resources
+└── AndroidManifest.xml
+```
+
+## 🚀 البدء
+
+### المتطلبات
+- Android Studio Arctic Fox أو أحدث
+- SDK 24+
+- JDK 17
+
+### الخطوات
+1. استنساخ المستودع
+2. فتح المشروع في Android Studio
+3. إضافة google-services.json (Firebase)
+4. تشغيل Sync Gradle
+5. تشغيل التطبيق
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت MIT License
+
+---
+
+تم الإنشاء بواسطة Aboulaila123 ❤️
